@@ -113,4 +113,3 @@ Generator tests verify card number format, fraud injection ratios, and clean shu
 ## License
 
 MIT - see LICENSE file.
-
