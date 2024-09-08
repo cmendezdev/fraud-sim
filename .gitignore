@@ -1,0 +1,41 @@
+# Binaries
+/fraud-sim
+/cmd/fraud-sim/fraud-sim
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Test binary
+*.test
+
+# Go workspace
+go.work
+go.work.sum
+
+# Output directories
+/bin/
+/dist/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Env / secrets
+.env
+*.env.local
+
+# Dependency directories
+vendor/
+
+# Coverage
+*.out
+coverage.html
