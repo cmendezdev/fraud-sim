@@ -1,0 +1,27 @@
+# fraud-sim configuration
+# All values shown are the defaults. Omit any field to keep its default.
+
+kafka:
+  brokers:
+    - localhost:9092
+    # - kafka-broker-2:9092  # add more for HA
+  topic: transactions.raw
+  batch_size: 100
+  batch_timeout: 200ms
+  compression: snappy        # none | gzip | snappy | lz4
+  required_acks: 1           # 0 (none), 1 (leader), -1 (all)
+  async_writes: true
+  flush_interval: 1s
+
+generator:
+  rate_per_second: 100       # baseline transaction rate
+  fraud_ratio: 0.05          # 5% of transactions are fraudulent
+  cardholder_count: 500      # synthetic identities in the pool
+  jitter_pct: 0.2            # ±20% variance in generation interval
+  spike_multiplier: 3.0      # 3x normal rate during spike events
+  spike_duration: 30s        # how long each traffic spike lasts
+  spike_cooldown: 5m         # minimum time between spikes
+
+metrics:
+  listen_addr: ":9090"
+  path: /metrics
