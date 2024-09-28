@@ -145,3 +145,4 @@ func main() {
 
 	fmt.Printf("\nDone. Generated %d transactions (%d fraud) in this run.\n", total, fraud)
 }
+
