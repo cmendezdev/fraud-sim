@@ -89,3 +89,4 @@ func Serve(cfg config.MetricsConfig) error {
 	mux.Handle(cfg.Path, promhttp.Handler())
 	return http.ListenAndServe(cfg.ListenAddr, mux)
 }
+
