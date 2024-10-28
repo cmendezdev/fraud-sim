@@ -194,3 +194,4 @@ func (p *Producer) String() string {
 	sent, errs := p.Stats()
 	return fmt.Sprintf("Producer(sent=%d, errors=%d)", sent, errs)
 }
+
