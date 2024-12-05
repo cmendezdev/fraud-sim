@@ -137,4 +137,3 @@ func (c *Config) Validate() []string {
 
 	return issues
 }
-
