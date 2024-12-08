@@ -128,3 +128,4 @@ func CityIndex(rng *rand.Rand) int {
 func MerchantIndex(rng *rand.Rand) int {
 	return rng.Intn(len(Merchants))
 }
+
