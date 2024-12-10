@@ -329,3 +329,4 @@ func generateCardNumber(rng *rand.Rand) string {
 	}
 	return cardNum
 }
+
