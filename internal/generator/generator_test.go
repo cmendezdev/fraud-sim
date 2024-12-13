@@ -202,3 +202,4 @@ func TestStop(t *testing.T) {
 	// Calling Stop again should be safe (idempotent).
 	g.Stop()
 }
+
