@@ -25,3 +25,4 @@ generator:
 metrics:
   listen_addr: ":9090"
   path: /metrics
+
